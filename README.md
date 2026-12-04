@@ -114,7 +114,7 @@ El notebook conserva las salidas reales de sus diez celdas de código. Las dos g
 | Gráficas de Spark | [Errores HTTP](evidencias/spark-errores.png) · [Tráfico por hora](evidencias/spark-horas.png) |
 | Verificación | [Cotejo](evidencias/cotejo-spark.txt) · [12 pruebas](evidencias/pruebas-spark.txt) |
 
-El notebook y las salidas están listos para revisión antes de publicar. Después de tener la URL real de GitHub en la portada, `./scripts/demo.sh pdf` exporta `evidencias/Proyecto4.pdf` a partir de las salidas guardadas. El PDF se entrega en Classroom. En la exposición, abre Spark UI mientras el kernel está activo y usa la demo integrada del notebook para ver la pestaña de Structured Streaming.
+La portada del notebook enlaza este repositorio. `./scripts/demo.sh pdf` genera el [PDF definitivo](evidencias/Proyecto4.pdf) a partir de las salidas guardadas. El PDF se entrega en Classroom. En la exposición, abre Spark UI mientras el kernel está activo y usa la demo integrada del notebook para ver la pestaña de Structured Streaming.
 
 ## Colaboración
 
@@ -127,10 +127,10 @@ La distribución es provisional. Cada integrante trabaja con su cuenta, en una r
 | `ips-trafico` | Clasificación, ventana y tráfico horario |
 | `streaming-documentacion` | Lotes, progreso incremental y evidencia |
 
-Una vez autorizado y creado el repositorio, usa su URL real para clonar. El nombre de rama del ejemplo corresponde a la primera fila.
+Clona el repositorio y crea una rama a partir de `main`. El nombre de rama del ejemplo corresponde a la primera fila. Quienes participen sin acceso de escritura pueden hacer fork y abrir un Pull Request al repositorio original.
 
 ```bash
-git clone <URL_REAL_DE_GITHUB>
+git clone https://github.com/nekoscript-exe/Spark-WebLogs.git
 cd Spark-WebLogs
 git switch -c infra-parser
 ./scripts/descargar_datos.sh

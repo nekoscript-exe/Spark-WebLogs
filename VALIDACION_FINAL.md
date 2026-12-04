@@ -2,7 +2,7 @@
 
 **Ubicación** · `/home/azael/Proyectos/Spark-WebLogs` en Lifelya.
 
-**Estado** · Validación técnica completa. El notebook conserva las salidas de las diez celdas de código y ninguna contiene errores de ejecución. La publicación requiere autorización. El PDF definitivo se genera con el enlace real del repositorio.
+**Estado** · Validación técnica completa. El notebook conserva las salidas de las diez celdas de código y ninguna contiene errores de ejecución. El repositorio público y el PDF definitivo están disponibles. [Repositorio](https://github.com/nekoscript-exe/Spark-WebLogs) · [PDF](evidencias/Proyecto4.pdf)
 
 ## Entorno y reproducibilidad
 
@@ -14,7 +14,7 @@
 | Spark UI | HTTP 200 en http://127.0.0.1:4064/jobs/. Las capturas muestran Jobs y SQL; la interfaz está disponible mientras vive la sesión Spark |
 | Base pública | Construcción verificada desde `apache/spark:3.5.8-scala2.12-java17-python3-ubuntu` en Linux amd64. La configuración fija el digest |
 | Dataset | CRC y 4,477,843 líneas. SHA-256 coincide con la descarga directa del profesor |
-| Git | Repositorio local en `main`, sin commits ni remoto. La cuenta autenticada es `nekoscript-exe` |
+| Git | Repositorio público `nekoscript-exe/Spark-WebLogs`. Rama predeterminada `main` con seguimiento de `origin/main` |
 
 La aplicación reutilizó la base local de DataFrames para la corrida original. La prueba separada de la base pública importó Spark, JupyterLab y Matplotlib. El README explica la construcción en un equipo que no tiene las imágenes de las prácticas.
 
@@ -41,7 +41,7 @@ cd ~/Proyectos/Spark-WebLogs
 | Errores 4xx / 5xx | 85,002 / 5 |
 | Ruta líder | `/robots.txt` · 51,975 respuestas 404 (61.14% de los errores) |
 | IPs únicas / marcadas | 333,919 / 62 |
-| IP de mayor volumen, con alias | IP-012 · 155,128 peticiones, 872 errores |
+| IP de mayor volumen, con alias | IP-012 · 158,614 peticiones, 880 errores |
 | Pico / mínimo | 08:00 con 327,729 / 22:00 con 81,183 |
 | Tiempo Spark hasta agregados y gráficas | 18.185 s |
 | Tiempo de referencia Python | 23.212 s |
@@ -81,4 +81,4 @@ Las dos capturas de Streaming provienen de una repetición corta para registrar 
 
 Se conservaron el notebook, los resúmenes JSON de Spark y Python, las gráficas, las pruebas y las capturas de JupyterLab y Spark UI. La revisión del notebook corrigió el formato a 0.000715%, sustituyó IPs por alias y ocultó texto bruto de los descartes. Los resultados numéricos y las salidas de Spark se conservaron. Los archivos pesados, checkpoints, salidas sin anonimizar y el borrador anterior del PDF quedan fuera de Git.
 
-Una vez autorizado el repositorio `nekoscript-exe/Spark-WebLogs`, se agrega el enlace real a la portada y se ejecuta `./scripts/demo.sh pdf`. La publicación y el PDF definitivo siguen pendientes. Cada integrante debe contribuir con su propia cuenta para el requisito de colaboración.
+El enlace real del repositorio aparece al inicio del notebook y del PDF. La exportación se reproduce con `./scripts/demo.sh pdf`. Cada integrante debe contribuir con su propia cuenta para el requisito de colaboración.
