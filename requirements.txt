@@ -1,0 +1,7 @@
+# Spark 3.5.8 y Java 17 los suministra la imagen base.
+jupyterlab==4.4.10
+ipykernel==6.30.1
+nbclient==0.10.2
+nbformat==5.10.4
+reportlab==4.4.4
+matplotlib==3.10.7

@@ -1,0 +1,7 @@
+Llegó ENTRADA/verificacion-archivos/lote-0001.log
+Llegó ENTRADA/verificacion-archivos/lote-0002.log
+Llegó ENTRADA/verificacion-archivos/lote-0003.log
+  100000 ENTRADA/verificacion-archivos/lote-0001.log
+  100000 ENTRADA/verificacion-archivos/lote-0002.log
+  100000 ENTRADA/verificacion-archivos/lote-0003.log
+  300000 total

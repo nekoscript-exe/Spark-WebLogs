@@ -1,0 +1,20 @@
+name: lifelya-spark-weblogs
+services:
+  cuaderno:
+    image: lifelya-spark-weblogs:3.5.8
+    pull_policy: never
+    build:
+      context: .
+      args:
+        SPARK_WEBLOGS_BASE: ${SPARK_WEBLOGS_BASE:-apache/spark:3.5.8-scala2.12-java17-python3-ubuntu@sha256:dbe5f3b3926b01fa0b818ae8463c2994bfd2945d8db96d2337e23dc62d6fa73d}
+    init: true
+    user: "${WEBLOGS_UID:-1000}:${WEBLOGS_GID:-1000}"
+    environment:
+      HOME: /tmp
+      WEBLOGS_SPARK_PORT: "4064"
+    volumes:
+      - .:/proyecto
+    ports:
+      - "127.0.0.1:${WEBLOGS_JUPYTER_HOST_PORT:-8904}:8904"
+      - "127.0.0.1:${WEBLOGS_SPARK_HOST_PORT:-4064}:4064"
+    command: ["jupyter", "lab", "--no-browser", "--ip=0.0.0.0", "--port=8904", "--ServerApp.port_retries=0"]

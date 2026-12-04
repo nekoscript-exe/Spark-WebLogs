@@ -1,0 +1,53 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/04 01:21:47 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+test_agregaciones_y_empates (test_analytics.SparkTests) ... /usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 53476), raddr=('127.0.0.1', 36241)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 54470), raddr=('127.0.0.1', 46561)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 51074), raddr=('127.0.0.1', 43981)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 49858), raddr=('127.0.0.1', 44807)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_conteos_gzip (test_analytics.SparkTests) ... /usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 46178), raddr=('127.0.0.1', 43493)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 39260), raddr=('127.0.0.1', 35725)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 47246), raddr=('127.0.0.1', 40271)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 46888), raddr=('127.0.0.1', 35863)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_paridad_regex_stream (test_analytics.SparkTests) ... /usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 37426), raddr=('127.0.0.1', 35581)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_rangos_http (test_analytics.SparkTests) ... /usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 38598), raddr=('127.0.0.1', 41375)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_umbrales (test_analytics.SparkTests) ... /usr/lib/python3.10/socket.py:776: ResourceWarning: unclosed <socket.socket fd=8, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 55190), raddr=('127.0.0.1', 44091)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_particion_y_publicacion_sin_sobrescribir (test_parser.ArchivosTests) ... ok
+test_bytes_nulos_y_cero (test_parser.ParserTests) ... ok
+test_hora_literal_y_limites (test_parser.ParserTests) ... ok
+test_rango_long (test_parser.ParserTests) ... ok
+test_registro_y_tipos (test_parser.ParserTests) ... ok
+test_registros_invalidos (test_parser.ParserTests) ... ok
+test_variantes_observadas (test_parser.ParserTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.061s
+
+OK

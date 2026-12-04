@@ -1,0 +1,11 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/04 01:26:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/04 01:26:38 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+Llegó ENTRADA/demo-5e2c95dd0f/lote-0001.log
+Micro-batch 0 | entrada 100,000 | peticiones 100,000 | errores 2,673 | descartes 0
+Llegó ENTRADA/demo-5e2c95dd0f/lote-0002.log
+Micro-batch 1 | entrada 100,000 | peticiones 200,000 | errores 5,856 | descartes 0
+Llegó ENTRADA/demo-5e2c95dd0f/lote-0003.log
+Micro-batch 2 | entrada 100,000 | peticiones 300,000 | errores 7,659 | descartes 0
+Evidencia en resultados/generados/demo-5e2c95dd0f.json

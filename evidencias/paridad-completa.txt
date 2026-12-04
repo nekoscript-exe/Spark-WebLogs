@@ -1,0 +1,2 @@
+4477843 líneas cotejadas; 4477811 válidas y 32 descartadas.
+Las dos implementaciones devolvieron los mismos campos y hora. Tiempo 32.740 s.

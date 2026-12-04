@@ -1,0 +1,477 @@
+{
+  "corrida": "demo-5e2c95dd0f",
+  "trigger": "10 seconds",
+  "checkpoint": "checkpoints/demo-5e2c95dd0f",
+  "modo": "complete",
+  "consulta_activa_al_final": false,
+  "lotes": [
+    {
+      "archivo": "lote-0001.log",
+      "micro_batch": 0,
+      "filas_entrada": 100000,
+      "duracion_ms": 2223,
+      "hora_y_calidad": [
+        {
+          "hora": 0,
+          "total_lineas": 697,
+          "total_peticiones": 697,
+          "total_errores": 39
+        },
+        {
+          "hora": 1,
+          "total_lineas": 1902,
+          "total_peticiones": 1902,
+          "total_errores": 25
+        },
+        {
+          "hora": 2,
+          "total_lineas": 6079,
+          "total_peticiones": 6079,
+          "total_errores": 91
+        },
+        {
+          "hora": 3,
+          "total_lineas": 7666,
+          "total_peticiones": 7666,
+          "total_errores": 114
+        },
+        {
+          "hora": 4,
+          "total_lineas": 6363,
+          "total_peticiones": 6363,
+          "total_errores": 104
+        },
+        {
+          "hora": 5,
+          "total_lineas": 6587,
+          "total_peticiones": 6587,
+          "total_errores": 89
+        },
+        {
+          "hora": 6,
+          "total_lineas": 8550,
+          "total_peticiones": 8550,
+          "total_errores": 144
+        },
+        {
+          "hora": 7,
+          "total_lineas": 9978,
+          "total_peticiones": 9978,
+          "total_errores": 133
+        },
+        {
+          "hora": 8,
+          "total_lineas": 11837,
+          "total_peticiones": 11837,
+          "total_errores": 144
+        },
+        {
+          "hora": 9,
+          "total_lineas": 8040,
+          "total_peticiones": 8040,
+          "total_errores": 87
+        },
+        {
+          "hora": 10,
+          "total_lineas": 1989,
+          "total_peticiones": 1989,
+          "total_errores": 55
+        },
+        {
+          "hora": 11,
+          "total_lineas": 1763,
+          "total_peticiones": 1763,
+          "total_errores": 68
+        },
+        {
+          "hora": 12,
+          "total_lineas": 2930,
+          "total_peticiones": 2930,
+          "total_errores": 85
+        },
+        {
+          "hora": 13,
+          "total_lineas": 3023,
+          "total_peticiones": 3023,
+          "total_errores": 157
+        },
+        {
+          "hora": 14,
+          "total_lineas": 2658,
+          "total_peticiones": 2658,
+          "total_errores": 87
+        },
+        {
+          "hora": 15,
+          "total_lineas": 2366,
+          "total_peticiones": 2366,
+          "total_errores": 173
+        },
+        {
+          "hora": 16,
+          "total_lineas": 1098,
+          "total_peticiones": 1098,
+          "total_errores": 65
+        },
+        {
+          "hora": 17,
+          "total_lineas": 1784,
+          "total_peticiones": 1784,
+          "total_errores": 114
+        },
+        {
+          "hora": 18,
+          "total_lineas": 3222,
+          "total_peticiones": 3222,
+          "total_errores": 158
+        },
+        {
+          "hora": 19,
+          "total_lineas": 3562,
+          "total_peticiones": 3562,
+          "total_errores": 201
+        },
+        {
+          "hora": 20,
+          "total_lineas": 3403,
+          "total_peticiones": 3403,
+          "total_errores": 186
+        },
+        {
+          "hora": 21,
+          "total_lineas": 1956,
+          "total_peticiones": 1956,
+          "total_errores": 142
+        },
+        {
+          "hora": 22,
+          "total_lineas": 1491,
+          "total_peticiones": 1491,
+          "total_errores": 135
+        },
+        {
+          "hora": 23,
+          "total_lineas": 1056,
+          "total_peticiones": 1056,
+          "total_errores": 77
+        }
+      ],
+      "lineas_acumuladas": 100000,
+      "validos_acumulados": 100000,
+      "errores_acumulados": 2673,
+      "descartados_acumulados": 0
+    },
+    {
+      "archivo": "lote-0002.log",
+      "micro_batch": 1,
+      "filas_entrada": 100000,
+      "duracion_ms": 748,
+      "hora_y_calidad": [
+        {
+          "hora": 0,
+          "total_lineas": 3044,
+          "total_peticiones": 3044,
+          "total_errores": 116
+        },
+        {
+          "hora": 1,
+          "total_lineas": 5502,
+          "total_peticiones": 5502,
+          "total_errores": 109
+        },
+        {
+          "hora": 2,
+          "total_lineas": 12525,
+          "total_peticiones": 12525,
+          "total_errores": 160
+        },
+        {
+          "hora": 3,
+          "total_lineas": 16099,
+          "total_peticiones": 16099,
+          "total_errores": 213
+        },
+        {
+          "hora": 4,
+          "total_lineas": 13601,
+          "total_peticiones": 13601,
+          "total_errores": 215
+        },
+        {
+          "hora": 5,
+          "total_lineas": 12996,
+          "total_peticiones": 12996,
+          "total_errores": 198
+        },
+        {
+          "hora": 6,
+          "total_lineas": 15921,
+          "total_peticiones": 15921,
+          "total_errores": 318
+        },
+        {
+          "hora": 7,
+          "total_lineas": 17959,
+          "total_peticiones": 17959,
+          "total_errores": 327
+        },
+        {
+          "hora": 8,
+          "total_lineas": 20386,
+          "total_peticiones": 20386,
+          "total_errores": 282
+        },
+        {
+          "hora": 9,
+          "total_lineas": 17485,
+          "total_peticiones": 17485,
+          "total_errores": 468
+        },
+        {
+          "hora": 10,
+          "total_lineas": 7324,
+          "total_peticiones": 7324,
+          "total_errores": 181
+        },
+        {
+          "hora": 11,
+          "total_lineas": 5524,
+          "total_peticiones": 5524,
+          "total_errores": 195
+        },
+        {
+          "hora": 12,
+          "total_lineas": 7066,
+          "total_peticiones": 7066,
+          "total_errores": 193
+        },
+        {
+          "hora": 13,
+          "total_lineas": 7144,
+          "total_peticiones": 7144,
+          "total_errores": 508
+        },
+        {
+          "hora": 14,
+          "total_lineas": 5184,
+          "total_peticiones": 5184,
+          "total_errores": 184
+        },
+        {
+          "hora": 15,
+          "total_lineas": 4825,
+          "total_peticiones": 4825,
+          "total_errores": 341
+        },
+        {
+          "hora": 16,
+          "total_lineas": 2896,
+          "total_peticiones": 2896,
+          "total_errores": 221
+        },
+        {
+          "hora": 17,
+          "total_lineas": 3223,
+          "total_peticiones": 3223,
+          "total_errores": 200
+        },
+        {
+          "hora": 18,
+          "total_lineas": 4325,
+          "total_peticiones": 4325,
+          "total_errores": 248
+        },
+        {
+          "hora": 19,
+          "total_lineas": 4525,
+          "total_peticiones": 4525,
+          "total_errores": 286
+        },
+        {
+          "hora": 20,
+          "total_lineas": 4277,
+          "total_peticiones": 4277,
+          "total_errores": 270
+        },
+        {
+          "hora": 21,
+          "total_lineas": 3093,
+          "total_peticiones": 3093,
+          "total_errores": 270
+        },
+        {
+          "hora": 22,
+          "total_lineas": 2910,
+          "total_peticiones": 2910,
+          "total_errores": 199
+        },
+        {
+          "hora": 23,
+          "total_lineas": 2166,
+          "total_peticiones": 2166,
+          "total_errores": 154
+        }
+      ],
+      "lineas_acumuladas": 200000,
+      "validos_acumulados": 200000,
+      "errores_acumulados": 5856,
+      "descartados_acumulados": 0
+    },
+    {
+      "archivo": "lote-0003.log",
+      "micro_batch": 2,
+      "filas_entrada": 100000,
+      "duracion_ms": 665,
+      "hora_y_calidad": [
+        {
+          "hora": 0,
+          "total_lineas": 6273,
+          "total_peticiones": 6273,
+          "total_errores": 179
+        },
+        {
+          "hora": 1,
+          "total_lineas": 10631,
+          "total_peticiones": 10631,
+          "total_errores": 199
+        },
+        {
+          "hora": 2,
+          "total_lineas": 20284,
+          "total_peticiones": 20284,
+          "total_errores": 224
+        },
+        {
+          "hora": 3,
+          "total_lineas": 21753,
+          "total_peticiones": 21753,
+          "total_errores": 269
+        },
+        {
+          "hora": 4,
+          "total_lineas": 20951,
+          "total_peticiones": 20951,
+          "total_errores": 276
+        },
+        {
+          "hora": 5,
+          "total_lineas": 18648,
+          "total_peticiones": 18648,
+          "total_errores": 266
+        },
+        {
+          "hora": 6,
+          "total_lineas": 22472,
+          "total_peticiones": 22472,
+          "total_errores": 373
+        },
+        {
+          "hora": 7,
+          "total_lineas": 26026,
+          "total_peticiones": 26026,
+          "total_errores": 394
+        },
+        {
+          "hora": 8,
+          "total_lineas": 30758,
+          "total_peticiones": 30758,
+          "total_errores": 381
+        },
+        {
+          "hora": 9,
+          "total_lineas": 25545,
+          "total_peticiones": 25545,
+          "total_errores": 557
+        },
+        {
+          "hora": 10,
+          "total_lineas": 12688,
+          "total_peticiones": 12688,
+          "total_errores": 297
+        },
+        {
+          "hora": 11,
+          "total_lineas": 10466,
+          "total_peticiones": 10466,
+          "total_errores": 313
+        },
+        {
+          "hora": 12,
+          "total_lineas": 11009,
+          "total_peticiones": 11009,
+          "total_errores": 276
+        },
+        {
+          "hora": 13,
+          "total_lineas": 10703,
+          "total_peticiones": 10703,
+          "total_errores": 614
+        },
+        {
+          "hora": 14,
+          "total_lineas": 8271,
+          "total_peticiones": 8271,
+          "total_errores": 238
+        },
+        {
+          "hora": 15,
+          "total_lineas": 7559,
+          "total_peticiones": 7559,
+          "total_errores": 444
+        },
+        {
+          "hora": 16,
+          "total_lineas": 4611,
+          "total_peticiones": 4611,
+          "total_errores": 308
+        },
+        {
+          "hora": 17,
+          "total_lineas": 4549,
+          "total_peticiones": 4549,
+          "total_errores": 267
+        },
+        {
+          "hora": 18,
+          "total_lineas": 5286,
+          "total_peticiones": 5286,
+          "total_errores": 310
+        },
+        {
+          "hora": 19,
+          "total_lineas": 5324,
+          "total_peticiones": 5324,
+          "total_errores": 339
+        },
+        {
+          "hora": 20,
+          "total_lineas": 5152,
+          "total_peticiones": 5152,
+          "total_errores": 350
+        },
+        {
+          "hora": 21,
+          "total_lineas": 3767,
+          "total_peticiones": 3767,
+          "total_errores": 316
+        },
+        {
+          "hora": 22,
+          "total_lineas": 3628,
+          "total_peticiones": 3628,
+          "total_errores": 267
+        },
+        {
+          "hora": 23,
+          "total_lineas": 3646,
+          "total_peticiones": 3646,
+          "total_errores": 202
+        }
+      ],
+      "lineas_acumuladas": 300000,
+      "validos_acumulados": 300000,
+      "errores_acumulados": 7659,
+      "descartados_acumulados": 0
+    }
+  ]
+}

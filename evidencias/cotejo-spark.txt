@@ -1,0 +1,7 @@
+Spark y Python coinciden en métricas, top 10 de rutas, 20 pares ruta/estado, 24 horas, conteos de IP y ambos rankings.
+Las 24 horas suman 4,477,811 peticiones válidas.
+CSV Spark: 8979 pares únicos; 85,002 errores 4xx y 5 errores 5xx.
+CSV Spark: 62 IPs únicas, ordenadas y con ambos umbrales superados.
+demo-a2c902d771: 3 commits en checkpoint; 300,000 filas, 7,659 errores y 0 descartes.
+demo-5e2c95dd0f: 3 commits en checkpoint; 300,000 filas, 7,659 errores y 0 descartes.
+Notebook: 10 celdas de código con salidas y 0 errores de ejecución.

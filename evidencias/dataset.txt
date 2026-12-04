@@ -1,0 +1,3 @@
+DATOS/access_log.gz: OK
+Líneas: 4477843
+SHA-256 coincidente con descarga directa del repositorio del profesor: 078835b03b613d220ae5b13dbc4db35df559f9ab6bcc006b9288758a7ec59fbb

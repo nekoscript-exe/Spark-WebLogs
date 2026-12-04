@@ -1,0 +1,405 @@
+{
+  "motor": "Python / biblioteca estándar",
+  "metricas": {
+    "originales": 4477843,
+    "validos": 4477811,
+    "descartados": 32,
+    "porcentaje_descartado": 0.000714629789387435,
+    "bytes_conocidos": 4128989,
+    "horas_interpretables": 4477811,
+    "errores_http": 85007,
+    "errores_4xx": 85002,
+    "errores_5xx": 5,
+    "status_min": 200,
+    "status_max": 500
+  },
+  "top_rutas": [
+    {
+      "ruta": "/robots.txt",
+      "total_errores": 51975
+    },
+    {
+      "ruta": "/images/filmpics/0000/6231/MBF014_Cannibal_3D.jpg/img%5Drnrn%5Bimg%5Dhttp://www.visualprezz.net/images/tp.jpg%5B/img%5Drnrn%5Bimg%5Dhttp://www.visualprezz.net/img_post/Style_10/info_film.png",
+      "total_errores": 1632
+    },
+    {
+      "ruta": "/database/index.php",
+      "total_errores": 1543
+    },
+    {
+      "ruta": "/favicon.ico",
+      "total_errores": 1138
+    },
+    {
+      "ruta": "/images/trailers/cityhunter.mpg",
+      "total_errores": 890
+    },
+    {
+      "ruta": "/images/filmpics/0000/6231/MBF014_Cannibal_3D.jpg/img]rnrn[img]http://www.visualprezz.net/images/tp.jpg[/img]rnrn[img]http://www.visualprezz.net/img_post/Style_10/info_film.png",
+      "total_errores": 759
+    },
+    {
+      "ruta": "/images/frontpagepics/0000/0077/Risenfront.jpg",
+      "total_errores": 721
+    },
+    {
+      "ruta": "/images/trailers/gameofdeath.mpg",
+      "total_errores": 632
+    },
+    {
+      "ruta": "/about-us/contact-details",
+      "total_errores": 539
+    },
+    {
+      "ruta": "/images/filmpics/0000/5857/RogueNinja-7.jpg",
+      "total_errores": 404
+    }
+  ],
+  "detalle_20": [
+    {
+      "ruta": "/robots.txt",
+      "status": 404,
+      "total_errores": 51975
+    },
+    {
+      "ruta": "/images/filmpics/0000/6231/MBF014_Cannibal_3D.jpg/img%5Drnrn%5Bimg%5Dhttp://www.visualprezz.net/images/tp.jpg%5B/img%5Drnrn%5Bimg%5Dhttp://www.visualprezz.net/img_post/Style_10/info_film.png",
+      "status": 404,
+      "total_errores": 1632
+    },
+    {
+      "ruta": "/database/index.php",
+      "status": 401,
+      "total_errores": 1543
+    },
+    {
+      "ruta": "/favicon.ico",
+      "status": 404,
+      "total_errores": 1137
+    },
+    {
+      "ruta": "/images/trailers/cityhunter.mpg",
+      "status": 404,
+      "total_errores": 890
+    },
+    {
+      "ruta": "/images/filmpics/0000/6231/MBF014_Cannibal_3D.jpg/img]rnrn[img]http://www.visualprezz.net/images/tp.jpg[/img]rnrn[img]http://www.visualprezz.net/img_post/Style_10/info_film.png",
+      "status": 404,
+      "total_errores": 759
+    },
+    {
+      "ruta": "/images/frontpagepics/0000/0077/Risenfront.jpg",
+      "status": 404,
+      "total_errores": 721
+    },
+    {
+      "ruta": "/images/trailers/gameofdeath.mpg",
+      "status": 404,
+      "total_errores": 632
+    },
+    {
+      "ruta": "/about-us/contact-details",
+      "status": 404,
+      "total_errores": 539
+    },
+    {
+      "ruta": "/images/filmpics/0000/5857/RogueNinja-7.jpg",
+      "status": 404,
+      "total_errores": 404
+    },
+    {
+      "ruta": "/videos/Video_Ong.php",
+      "status": 404,
+      "total_errores": 360
+    },
+    {
+      "ruta": "/images/trailers/ouaticthree.mpg",
+      "status": 404,
+      "total_errores": 352
+    },
+    {
+      "ruta": "/images/trailers/myluckystars.mpg",
+      "status": 404,
+      "total_errores": 327
+    },
+    {
+      "ruta": "/images/trailers/ichithekiller.MPG",
+      "status": 404,
+      "total_errores": 236
+    },
+    {
+      "ruta": "/database/",
+      "status": 401,
+      "total_errores": 232
+    },
+    {
+      "ruta": "/faq/email.php",
+      "status": 404,
+      "total_errores": 173
+    },
+    {
+      "ruta": "/images/filmpics/0000/0000/",
+      "status": 404,
+      "total_errores": 157
+    },
+    {
+      "ruta": "/images/filmpics/0001/1023/197-the-greatest-dvd-2d-1535x2173_thumb.jpg",
+      "status": 404,
+      "total_errores": 146
+    },
+    {
+      "ruta": "/images/filmmediablock/541/PDVD_008.jpg",
+      "status": 404,
+      "total_errores": 137
+    },
+    {
+      "ruta": "/images/filmmediablock/541/PDVD_001.jpg",
+      "status": 404,
+      "total_errores": 136
+    }
+  ],
+  "ips_unicas": 333919,
+  "ips_sospechosas": 62,
+  "sospechosas_10": [
+    {
+      "ip": "IP-002",
+      "total_peticiones": 481,
+      "total_errores": 481,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-003",
+      "total_peticiones": 383,
+      "total_errores": 383,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-004",
+      "total_peticiones": 371,
+      "total_errores": 371,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-005",
+      "total_peticiones": 359,
+      "total_errores": 359,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-006",
+      "total_peticiones": 269,
+      "total_errores": 269,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-007",
+      "total_peticiones": 237,
+      "total_errores": 237,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-008",
+      "total_peticiones": 231,
+      "total_errores": 231,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-009",
+      "total_peticiones": 219,
+      "total_errores": 219,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-010",
+      "total_peticiones": 201,
+      "total_errores": 201,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    },
+    {
+      "ip": "IP-011",
+      "total_peticiones": 200,
+      "total_errores": 200,
+      "porcentaje_errores": 100.0,
+      "clasificacion": "sospechosa"
+    }
+  ],
+  "volumen_10": [
+    {
+      "ip": "IP-012",
+      "total_peticiones": 158614,
+      "total_errores": 880,
+      "porcentaje_errores": 0.554806007035949,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-013",
+      "total_peticiones": 51942,
+      "total_errores": 40,
+      "porcentaje_errores": 0.07700897154518502,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-014",
+      "total_peticiones": 47503,
+      "total_errores": 114,
+      "porcentaje_errores": 0.23998484306254342,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-015",
+      "total_peticiones": 43592,
+      "total_errores": 877,
+      "porcentaje_errores": 2.0118370343182237,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-016",
+      "total_peticiones": 37554,
+      "total_errores": 4,
+      "porcentaje_errores": 0.01065132875326197,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-017",
+      "total_peticiones": 22516,
+      "total_errores": 573,
+      "porcentaje_errores": 2.5448569905844733,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-018",
+      "total_peticiones": 20866,
+      "total_errores": 1020,
+      "porcentaje_errores": 4.888335090577974,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-019",
+      "total_peticiones": 19667,
+      "total_errores": 9,
+      "porcentaje_errores": 0.04576193623836884,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-020",
+      "total_peticiones": 18878,
+      "total_errores": 1,
+      "porcentaje_errores": 0.005297171310520182,
+      "clasificacion": "habitual"
+    },
+    {
+      "ip": "IP-021",
+      "total_peticiones": 18721,
+      "total_errores": 30,
+      "porcentaje_errores": 0.1602478500080124,
+      "clasificacion": "habitual"
+    }
+  ],
+  "horas": [
+    {
+      "hora": 0,
+      "total_peticiones": 119827
+    },
+    {
+      "hora": 1,
+      "total_peticiones": 165528
+    },
+    {
+      "hora": 2,
+      "total_peticiones": 246174
+    },
+    {
+      "hora": 3,
+      "total_peticiones": 273089
+    },
+    {
+      "hora": 4,
+      "total_peticiones": 273019
+    },
+    {
+      "hora": 5,
+      "total_peticiones": 264181
+    },
+    {
+      "hora": 6,
+      "total_peticiones": 294837
+    },
+    {
+      "hora": 7,
+      "total_peticiones": 312028
+    },
+    {
+      "hora": 8,
+      "total_peticiones": 327729
+    },
+    {
+      "hora": 9,
+      "total_peticiones": 300459
+    },
+    {
+      "hora": 10,
+      "total_peticiones": 218300
+    },
+    {
+      "hora": 11,
+      "total_peticiones": 201494
+    },
+    {
+      "hora": 12,
+      "total_peticiones": 190769
+    },
+    {
+      "hora": 13,
+      "total_peticiones": 186695
+    },
+    {
+      "hora": 14,
+      "total_peticiones": 176137
+    },
+    {
+      "hora": 15,
+      "total_peticiones": 157751
+    },
+    {
+      "hora": 16,
+      "total_peticiones": 127295
+    },
+    {
+      "hora": 17,
+      "total_peticiones": 108463
+    },
+    {
+      "hora": 18,
+      "total_peticiones": 95420
+    },
+    {
+      "hora": 19,
+      "total_peticiones": 93162
+    },
+    {
+      "hora": 20,
+      "total_peticiones": 87680
+    },
+    {
+      "hora": 21,
+      "total_peticiones": 85914
+    },
+    {
+      "hora": 22,
+      "total_peticiones": 81183
+    },
+    {
+      "hora": 23,
+      "total_peticiones": 90677
+    }
+  ],
+  "segundos": 23.212
+}
